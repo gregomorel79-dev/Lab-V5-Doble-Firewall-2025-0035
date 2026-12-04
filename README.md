@@ -142,6 +142,10 @@ Desde **PC-EXT**: el acceso por **HTTPS funciona** y el **puerto 80 queda cerrad
 
 ![HTTPS permitido y HTTP bloqueado](img/18-pcext-https-ok-http-bloqueado.png)
 
+**Logs** de FWP filtrados por PC-EXT (200.20.35.10): HTTPS hacia la IP virtual aceptado por `INTERNET-a-WEB-HTTPS` y los intentos a otro puerto denegados por la política implícita (0):
+
+![Logs de FWP](img/29-fwp-log-publicacion.png)
+
 ### 4.4 Web a base de datos (objetivo 4)
 
 En FWI:
