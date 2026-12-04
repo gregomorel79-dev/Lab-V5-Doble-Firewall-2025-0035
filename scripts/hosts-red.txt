@@ -1,0 +1,31 @@
+# Configuración de red de los equipos finales (GNS3 > clic derecho > Edit config)
+
+# PC-EXT
+auto eth0
+iface eth0 inet static
+	address 200.20.35.10
+	netmask 255.255.255.0
+	gateway 200.20.35.1
+
+# WEB-2025-0035
+auto eth0
+iface eth0 inet static
+	address 10.21.35.10
+	netmask 255.255.255.0
+	gateway 10.21.35.1
+	up ip route add 10.22.35.0/24 via 10.21.35.2
+	up ip route add 10.23.35.0/24 via 10.21.35.2
+
+# DB-2025-0035
+auto eth0
+iface eth0 inet static
+	address 10.22.35.10
+	netmask 255.255.255.0
+	gateway 10.22.35.1
+
+# PC-INT
+auto eth0
+iface eth0 inet static
+	address 10.23.35.10
+	netmask 255.255.255.0
+	gateway 10.23.35.1
